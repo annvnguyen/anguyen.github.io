@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>An Nguyen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <div id="myNav" class="overlay">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <div class="overlay-content">
+            <a href="index.html">01 ABOUT ME</a>
+            <a href="projects.html">02 PROJECTS</a>
+            <a href="resume.html">03 RESUME</a>
+            <a href="contact.html">04 CONTACT</a>
+        </div>
+    </div>
+    <header class="site-header">
+        <a href ="index.html">AN</a>
+        <a href ="contact.html">GET IN CONTACT</a>
+        <span style="font-size:30px;cursor:pointer; display: inline-block" onclick="openNav()">&#9776;</span>
+    </header>
+    <h1 style="text-align: center; font-size: 48px; font-family: Playfair Display; padding-top: 10px; color: #8c273a;">PROJECTS</h1>
+    <div class="board">
+        <div class="tile tile-1">
+            <span class="label">(1)</span>
+            <img src="images/placeholder.png" alt="Layout of PCB" class="gallery-item" onclick="openModal('modal1', 'Motor Interface Board')">
+        </div>
+        <div class="tile tile-2">
+            <span class="label">(2)</span>
+            <img src="images/placeholder.png" alt="Coming soon" class="gallery-item" onclick="openModal('modal2', '')">
+        </div>
+        <div class="tile tile-3">
+            <span class="label">(3)</span>
+            <img src="images/placeholder.png" alt="Coming soon" class="gallery-item" onclick="openModal('modal3', '')">
+        </div>
+        <div class="tile tile-4">
+            <span class="label">(4)</span>
+            <img src="images/placeholder.png" alt="Coming soon" class="gallery-item" onclick="openModal('modal4', '')">
+        </div>
+        <div class="notes">
+            <p>(1) Motor Interface Board</p>
+            <p>(2) </p>
+            <p>(3) </p>
+            <p>(4) </p>
+        </div>
+        <div id="modal1" class="modal">
+            <span class="close" onclick="closeModal('modal1')">&times;</span>
+            <div class="modal-content">
+                
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+<footer class="site-footer">
+    <p>© 2026 An Nguyen</p>
+    <div class="social-links">
+        <a href="https://www.linkedin.com/in/anviet-nguyen" target="_blank">LinkedIn</a>
+        <a href="https://github.com/annvnguyen" target="_blank">GitHub</a>
+        <a href="mailto:annvietnguyen@gmail.com">Email</a>
+    </div>
+</footer>
+</html>
